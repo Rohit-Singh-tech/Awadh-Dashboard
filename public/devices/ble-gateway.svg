@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="50%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+    <linearGradient id="darkCase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06283d" />
+      <stop offset="100%" stop-color="#031320" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.22" />
+    </filter>
+  </defs>
+  <rect width="360" height="220" fill="url(#bg)" />
+  <circle cx="180" cy="108" r="82" fill="#60a5fa" opacity="0.08" />
+  <ellipse cx="180" cy="186" rx="84" ry="11" fill="#0f172a" opacity="0.14" />
+  
+    <g filter="url(#shadow)">
+      <!-- Dual High-Gain Antennas -->
+      <rect x="128" y="30" width="9" height="54" rx="4.5" fill="#0f172a" stroke="#60a5fa" stroke-width="1.2"/>
+      <rect x="223" y="30" width="9" height="54" rx="4.5" fill="#0f172a" stroke="#60a5fa" stroke-width="1.2"/>
+      <circle cx="132.5" cy="30" r="4" fill="#60a5fa"/>
+      <circle cx="227.5" cy="30" r="4" fill="#60a5fa"/>
+      <!-- Gateway Chassis -->
+      <rect x="104" y="82" width="152" height="76" rx="14" fill="url(#darkCase)" stroke="#3b82f6" stroke-width="1.8"/>
+      <rect x="120" y="96" width="120" height="30" rx="6" fill="url(#screen)"/>
+      <!-- BLE + Cloud icon -->
+      <path d="M144,103 V119 L152,114 L140,107 M144,103 L152,108 L140,115" stroke="#60a5fa" stroke-width="1.8" stroke-linejoin="round"/>
+      <text x="164" y="115" fill="#93c5fd" font-family="monospace" font-size="10" font-weight="bold">100+ NODES</text>
+      <!-- Status LED strip -->
+      <circle cx="130" cy="142" r="4" fill="#10b981"/>
+      <circle cx="146" cy="142" r="4" fill="#3b82f6"/>
+      <circle cx="162" cy="142" r="4" fill="#22d3ee"/>
+      <rect x="196" y="137" width="38" height="10" rx="3" fill="#334155"/>
+    </g>
+  
+</svg>
