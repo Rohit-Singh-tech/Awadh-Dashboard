@@ -227,7 +227,7 @@ export const TECHNOLOGIES = [
     name: 'Liquidation Tracker',
     category: 'tracking-ai',
     categoryLabel: 'Tracking & Automation',
-    image: '/devices/liquidation-tracker.svg',
+    image: '/devices/site-liquidation-tracker.png',
     url: 'https://chatbot-9wvh.vercel.app/',
     reportUrl:
       'https://docs.google.com/document/d/1ZHHBooUfg9QI9yoIGr5PMC8zvEjT4dtLnC3uNxupoDc/edit?tab=t.0',
