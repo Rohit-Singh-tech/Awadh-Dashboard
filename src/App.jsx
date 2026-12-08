@@ -1,13 +1,11 @@
 import { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
-import HeroSection from './components/HeroSection';
-import AboutSection from './components/AboutSection';
-import TechnologiesSection from './components/TechnologiesSection';
-import PartnershipsSection from './components/PartnershipsSection';
-import ContactSection from './components/ContactSection';
+import HomePage from './components/HomePage';
+import TechnologiesPage from './components/TechnologiesPage';
+import ReportsPage from './components/ReportsPage';
 import Footer from './components/Footer';
 
-const VALID_PAGES = ['home', 'about', 'technologies', 'partnerships', 'contact'];
+const VALID_PAGES = ['home', 'technologies', 'reports'];
 
 function getPageFromHash() {
   const hash = window.location.hash.replace(/^#\/?/, '').toLowerCase();
@@ -16,6 +14,7 @@ function getPageFromHash() {
 
 export default function App() {
   const [activePage, setActivePage] = useState(getPageFromHash);
+  const [selectedCategory, setSelectedCategory] = useState('all');
 
   useEffect(() => {
     const onHashChange = () => {
@@ -26,8 +25,9 @@ export default function App() {
     return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
-  const handleNavigate = (pageId) => {
+  const handleNavigate = (pageId, category = 'all') => {
     const target = VALID_PAGES.includes(pageId) ? pageId : 'home';
+    setSelectedCategory(category);
     setActivePage(target);
     window.location.hash = target === 'home' ? '' : `#${target}`;
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -38,15 +38,11 @@ export default function App() {
       <Navbar activePage={activePage} onNavigate={handleNavigate} />
 
       <main className="flex-1">
-        {activePage === 'home' && <HeroSection />}
-        {activePage === 'about' && <AboutSection />}
+        {activePage === 'home' && <HomePage onNavigate={handleNavigate} />}
         {activePage === 'technologies' && (
-          <TechnologiesSection onNavigate={handleNavigate} />
+          <TechnologiesPage initialCategory={selectedCategory} />
         )}
-        {activePage === 'partnerships' && (
-          <PartnershipsSection onNavigate={handleNavigate} />
-        )}
-        {activePage === 'contact' && <ContactSection />}
+        {activePage === 'reports' && <ReportsPage />}
       </main>
 
       <Footer onNavigate={handleNavigate} />

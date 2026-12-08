@@ -1,7 +1,6 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import {
   Search,
-  ArrowRight,
   ExternalLink,
   FileText,
   Clock,
@@ -9,10 +8,14 @@ import {
 } from 'lucide-react';
 import { TECHNOLOGIES, TECH_CATEGORIES } from '../data/technologies';
 
-export default function TechnologiesSection({ onNavigate }) {
+export default function TechnologiesPage({ initialCategory = 'all' }) {
   const [searchQuery, setSearchQuery] = useState('');
-  const [activeCategory, setActiveCategory] = useState('all');
+  const [activeCategory, setActiveCategory] = useState(initialCategory);
   const [pendingTech, setPendingTech] = useState(null);
+
+  useEffect(() => {
+    setActiveCategory(initialCategory || 'all');
+  }, [initialCategory]);
 
   const filteredTechnologies = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -31,18 +34,18 @@ export default function TechnologiesSection({ onNavigate }) {
   return (
     <section id="technologies" className="py-14 sm:py-20 bg-[#f8fafc]">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Heading matching ihub-awadh.in/technologies/ */}
+        {/* Heading matching previous version format */}
         <div className="text-center max-w-3xl mx-auto mb-8">
           <h2 className="font-display text-2xl sm:text-4xl font-extrabold text-[#003388]">
-            AWaDH Technologies
+            Our Technologies
           </h2>
           <div className="w-16 h-1 bg-[#ff9f10] mx-auto mt-3 rounded-full" />
           <p className="text-slate-600 text-sm sm:text-base mt-4 leading-relaxed">
-            Unlock the potential of AWaDH developed technologies to revolutionize your operations. Click any technology to launch its website or open its project report.
+            Explore our complete portfolio of connected sensors, hardware devices, and software platforms. Click any card to open its live website or technical report.
           </p>
         </div>
 
-        {/* Search Container matching .search-container */}
+        {/* Centered Search Box */}
         <div className="max-w-[600px] mx-auto mb-6">
           <label htmlFor="tech-search" className="sr-only">
             Search technologies
@@ -105,7 +108,7 @@ export default function TechnologiesSection({ onNavigate }) {
           })}
         </div>
 
-        {/* 1 / 2 / 3 / 4 Column Grid matching .tech-brief-grid */}
+        {/* 1 / 2 / 3 / 4 Column Grid */}
         {filteredTechnologies.length === 0 ? (
           <div className="bg-white rounded-lg border border-slate-200 p-12 text-center max-w-xl mx-auto">
             <p className="text-slate-600 font-medium">
@@ -117,7 +120,7 @@ export default function TechnologiesSection({ onNavigate }) {
                 setSearchQuery('');
                 setActiveCategory('all');
               }}
-              className="mt-4 px-5 py-2 rounded-md bg-[#003388] text-white text-sm font-semibold hover:bg-[#002666] transition-colors"
+              className="mt-4 px-5 py-2 rounded-md bg-[#003388] text-white text-sm font-semibold hover:bg-[#002666] transition-colors cursor-pointer"
             >
               Reset Filters
             </button>
@@ -142,12 +145,11 @@ export default function TechnologiesSection({ onNavigate }) {
                   key={tech.id}
                   className="group bg-white rounded-lg border border-[#e2e8f0] overflow-hidden shadow-xs hover:shadow-lg hover:-translate-y-1 hover:border-slate-300 transition-all duration-200 flex flex-col"
                 >
-                  {/* Clickable Image + Title + Description -> opens Technology Website */}
                   <TopWrapper
                     {...topProps}
                     className="flex flex-col flex-1 text-left focus:outline-none cursor-pointer"
                   >
-                    <div className="relative w-full aspect-video overflow-hidden bg-white border-b border-slate-200 flex items-center justify-center">
+                    <div className="relative w-full aspect-video overflow-hidden bg-white border-b border-slate-200 flex items-center justify-center p-2">
                       <img
                         src={tech.image}
                         alt={tech.name}
@@ -178,7 +180,7 @@ export default function TechnologiesSection({ onNavigate }) {
                     </div>
                   </TopWrapper>
 
-                  {/* Action Footer: Website Button + Project Report Button */}
+                  {/* Action Footer: Open Website + Report */}
                   <div className="px-5 pb-5 pt-2 flex items-center gap-2 mt-auto">
                     {tech.url ? (
                       <a
@@ -227,7 +229,7 @@ export default function TechnologiesSection({ onNavigate }) {
         )}
       </div>
 
-      {/* Modal for item without published URL in sheet */}
+      {/* Modal for item without published URL yet */}
       {pendingTech && (
         <div
           className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4"
@@ -237,7 +239,7 @@ export default function TechnologiesSection({ onNavigate }) {
             className="bg-white rounded-xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-200"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="relative bg-white border-b border-slate-200 aspect-video flex items-center justify-center">
+            <div className="relative bg-white border-b border-slate-200 aspect-video flex items-center justify-center p-4">
               <img
                 src={pendingTech.image}
                 alt={pendingTech.name}
@@ -247,7 +249,7 @@ export default function TechnologiesSection({ onNavigate }) {
                 type="button"
                 onClick={() => setPendingTech(null)}
                 aria-label="Close"
-                className="absolute top-3 right-3 w-8 h-8 rounded-full bg-slate-800/80 text-white flex items-center justify-center hover:bg-slate-900"
+                className="absolute top-3 right-3 w-8 h-8 rounded-full bg-slate-800/80 text-white flex items-center justify-center hover:bg-slate-900 cursor-pointer"
               >
                 <X className="w-4 h-4" />
               </button>
@@ -260,28 +262,15 @@ export default function TechnologiesSection({ onNavigate }) {
                 {pendingTech.shortDescription}
               </p>
               <div className="mt-4 p-3 rounded-lg bg-[#f8fafc] border border-slate-200 text-xs text-slate-600">
-                <strong className="text-slate-800">Status:</strong> Website link is not yet assigned in the sheet.
+                <strong className="text-slate-800">Status:</strong> Website link is not yet assigned.
               </div>
-              <div className="mt-5 flex gap-3">
-                <button
-                  type="button"
-                  onClick={() => {
-                    setPendingTech(null);
-                    onNavigate('contact');
-                  }}
-                  className="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#003388] text-white text-sm font-semibold hover:bg-[#002666] transition-colors"
-                >
-                  <span>Inquire Now</span>
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setPendingTech(null)}
-                  className="px-4 py-2.5 rounded-lg bg-slate-100 text-slate-700 text-sm font-semibold hover:bg-slate-200 transition-colors"
-                >
-                  Close
-                </button>
-              </div>
+              <button
+                type="button"
+                onClick={() => setPendingTech(null)}
+                className="mt-5 w-full px-4 py-2.5 rounded-lg bg-[#003388] text-white text-sm font-semibold hover:bg-[#002666] transition-colors cursor-pointer"
+              >
+                Close
+              </button>
             </div>
           </div>
         </div>

@@ -1,12 +1,10 @@
 import { useState, useEffect } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Cpu } from 'lucide-react';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Home' },
-  { id: 'about', label: 'About Us' },
   { id: 'technologies', label: 'Technologies' },
-  { id: 'partnerships', label: 'Partnerships' },
-  { id: 'contact', label: 'Contact Us' },
+  { id: 'reports', label: 'Project Reports' },
 ];
 
 export default function Navbar({ activePage, onNavigate }) {
@@ -32,29 +30,27 @@ export default function Navbar({ activePage, onNavigate }) {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
-          {/* Brand Logo + Title */}
+          {/* Clean Brand Emblem + Title (no external org/firm branding) */}
           <button
             type="button"
             onClick={() => handleSelect('home')}
-            className="flex items-center gap-3 text-left focus:outline-none cursor-pointer"
+            className="flex items-center gap-3 text-left focus:outline-none cursor-pointer group"
           >
-            <img
-              src="/official/awadh-logo.png"
-              alt="iHub – AWaDH IIT Ropar Logo"
-              className="h-12 sm:h-14 w-auto object-contain"
-            />
-            <div className="hidden sm:block border-l border-slate-200 pl-3">
-              <span className="font-display font-extrabold text-base sm:text-lg text-[#003388] block leading-tight">
-                Awadh Dashboard
+            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#003388] to-[#0ea5e9] flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform">
+              <Cpu className="w-6 h-6" />
+            </div>
+            <div>
+              <span className="font-display font-extrabold text-lg sm:text-xl text-[#003388] block leading-tight">
+                Tech Dashboard
               </span>
               <span className="text-[11px] font-medium text-slate-500 block">
-                IIT Ropar TIF (AWaDH)
+                Connected Hardware &amp; Systems Portfolio
               </span>
             </div>
           </button>
 
-          {/* Clean Desktop Navigation (no social icons, no yellow top strip) */}
-          <nav className="hidden lg:flex items-center gap-2" aria-label="Primary Navigation">
+          {/* Desktop Navigation */}
+          <nav className="hidden md:flex items-center gap-2" aria-label="Primary Navigation">
             {NAV_ITEMS.map((item) => {
               const isActive = activePage === item.id;
               return (
@@ -83,7 +79,7 @@ export default function Navbar({ activePage, onNavigate }) {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileOpen}
-            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-slate-200 text-[#003388] hover:bg-slate-50"
+            className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-slate-200 text-[#003388] hover:bg-slate-50"
           >
             {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -92,7 +88,7 @@ export default function Navbar({ activePage, onNavigate }) {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1 shadow-lg">
+        <div className="md:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1 shadow-lg">
           {NAV_ITEMS.map((item) => {
             const isActive = activePage === item.id;
             return (

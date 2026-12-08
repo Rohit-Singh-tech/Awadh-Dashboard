@@ -1,28 +1,28 @@
 export const TECH_CATEGORIES = [
   { id: 'all', label: 'All Technologies' },
-  { id: 'agri-soil', label: 'Agriculture & Soil' },
-  { id: 'water-irrigation', label: 'Water & Irrigation' },
-  { id: 'iot-gateways', label: 'IoT, BLE & Industrial' },
-  { id: 'livestock-env', label: 'Livestock & Environment' },
-  { id: 'tracking-ai', label: 'Tracking & AI' },
+  { id: 'env-soil', label: 'Environmental & Soil' },
+  { id: 'water-fluid', label: 'Water & Fluid Systems' },
+  { id: 'iot-industrial', label: 'IoT, BLE & Industrial' },
+  { id: 'bio-health', label: 'Bio-Sensing & Air' },
+  { id: 'tracking-ai', label: 'Tracking & Automation' },
 ];
 
 export const TECHNOLOGIES = [
   {
     id: 'digital-entomology',
     name: 'Digital Entomology',
-    category: 'agri-soil',
-    categoryLabel: 'Agriculture & Soil',
-    image: '/devices/real-digital-entomology.jpg',
+    category: 'env-soil',
+    categoryLabel: 'Environmental & Soil',
+    image: '/devices/site-digital-entomology.png',
     url: 'https://staging.d6v0gzjd284f1.amplifyapp.com',
     reportUrl: null,
     shortDescription:
-      'AI-powered automated insect pest trapping and image-based species identification system for real-time crop protection.',
+      'AI-powered automated insect trapping and image-based species identification system for real-time pest monitoring.',
   },
   {
     id: 'data-logger',
     name: 'Data Logger',
-    category: 'iot-gateways',
+    category: 'iot-industrial',
     categoryLabel: 'IoT, BLE & Industrial',
     image: '/devices/site-data-logger.png',
     url: 'https://datalogger-smoky.vercel.app/',
@@ -34,8 +34,8 @@ export const TECHNOLOGIES = [
   {
     id: 'rain-gauge',
     name: 'Rain Gauge',
-    category: 'water-irrigation',
-    categoryLabel: 'Water & Irrigation',
+    category: 'water-fluid',
+    categoryLabel: 'Water & Fluid Systems',
     image: '/devices/site-rain-gauge.png',
     url: 'https://arg-eosin-gamma.vercel.app/',
     reportUrl:
@@ -46,32 +46,32 @@ export const TECHNOLOGIES = [
   {
     id: 'cow-health',
     name: 'Cow Health Monitoring System',
-    category: 'livestock-env',
-    categoryLabel: 'Livestock & Environment',
+    category: 'bio-health',
+    categoryLabel: 'Bio-Sensing & Air',
     image: '/devices/site-cow-health.png',
     url: 'https://cowdashboard.vercel.app/',
     reportUrl:
       'https://docs.google.com/document/d/1P3EW8M1UVyN-CbwNPvjXz90Rcf3WnA4_/edit',
     shortDescription:
-      'Gateway-less smart wearable collar and livestock analytics platform tracking cattle activity, rumination, and vitals.',
+      'Gateway-less smart wearable collar and analytics platform tracking cattle activity, rumination, and vital health signals.',
   },
   {
     id: 'aviear',
     name: 'AviEar',
-    category: 'livestock-env',
-    categoryLabel: 'Livestock & Environment',
+    category: 'bio-health',
+    categoryLabel: 'Bio-Sensing & Air',
     image: '/devices/site-aviear.png',
     url: 'https://aviear-q9hw.vercel.app/',
     reportUrl:
       'https://docs.google.com/document/d/16xfRcA9uJGA3sfDOtpY-YK9p8_6MOBv0Rj-aJ0Srk3g/edit?usp=sharing',
     shortDescription:
-      'Solar-powered low-power bio-acoustic edge node for real-time avian biodiversity monitoring and bird species recognition.',
+      'Solar-powered low-power bio-acoustic edge node for real-time avian biodiversity monitoring and species recognition.',
   },
   {
     id: 'atrh',
     name: 'ATRH',
-    category: 'livestock-env',
-    categoryLabel: 'Livestock & Environment',
+    category: 'bio-health',
+    categoryLabel: 'Bio-Sensing & Air',
     image: '/devices/site-atrh.png',
     url: 'https://atrh-two-teal.vercel.app/',
     reportUrl:
@@ -82,7 +82,7 @@ export const TECHNOLOGIES = [
   {
     id: 'ble-gateway',
     name: 'BLE Gateway',
-    category: 'iot-gateways',
+    category: 'iot-industrial',
     categoryLabel: 'IoT, BLE & Industrial',
     image: '/devices/site-ble-gateway.png',
     url: 'https://blegateway.vercel.app/',
@@ -93,32 +93,32 @@ export const TECHNOLOGIES = [
   },
   {
     id: 'flow-sensor',
-    name: 'Water and Air Flow Sensor',
-    category: 'water-irrigation',
-    categoryLabel: 'Water & Irrigation',
+    name: 'Ultrasonic Anemometer',
+    category: 'bio-health',
+    categoryLabel: 'Bio-Sensing & Air',
     image: '/devices/site-flow-sensor.png',
     url: 'https://ultrasonic-5jhe.vercel.app/',
     reportUrl:
       'https://docs.google.com/document/d/1pUzdl2Xv2qpFexeQ1M7oQh1qbDTwEUfDdCcmZGvaqX4/edit?tab=t.0',
     shortDescription:
-      'Solid-state ultrasonic anemometer and water flow sensing unit delivering drift-free velocity and discharge telemetry.',
+      'Solid-state two-axis ultrasonic time-of-flight meteorological instrument measuring real-time wind speed and wind direction with no moving parts.',
   },
   {
     id: 'ambitag',
     name: 'Ambitag and AmbiTag Blue',
     category: 'tracking-ai',
-    categoryLabel: 'Tracking & AI',
+    categoryLabel: 'Tracking & Automation',
     image: '/devices/site-ambitag.png',
     url: 'https://ambitag-jb4b.vercel.app/',
     reportUrl:
       'https://docs.google.com/document/d/1aXO6qoLj8C6ny77S4gYHFWca5s8deQ0GEjJr602abds/edit?usp=sharing',
     shortDescription:
-      'India’s indigenous USB and BLE cold-chain temperature logger safeguarding vaccines, perishables, and pharmaceuticals.',
+      'Indigenous USB and BLE cold-chain temperature logger safeguarding vaccines, perishables, and temperature-sensitive cargo.',
   },
   {
     id: 'modview',
     name: 'Modview',
-    category: 'iot-gateways',
+    category: 'iot-industrial',
     categoryLabel: 'IoT, BLE & Industrial',
     image: '/devices/site-modview.png',
     url: 'https://modview-h812.vercel.app/',
@@ -130,8 +130,8 @@ export const TECHNOLOGIES = [
   {
     id: 'soil-spectra',
     name: 'Optical Soil Quality & Soil Spectra',
-    category: 'agri-soil',
-    categoryLabel: 'Agriculture & Soil',
+    category: 'env-soil',
+    categoryLabel: 'Environmental & Soil',
     image: '/devices/site-soil-spectra.png',
     url: 'https://soil-utqh.vercel.app/',
     reportUrl:
@@ -142,44 +142,44 @@ export const TECHNOLOGIES = [
   {
     id: 'water-irrigation',
     name: 'Water Irrigation Control System',
-    category: 'water-irrigation',
-    categoryLabel: 'Water & Irrigation',
-    image: '/devices/site-water-irrigation.jpg',
+    category: 'water-fluid',
+    categoryLabel: 'Water & Fluid Systems',
+    image: '/devices/site-water-irrigation.png',
     url: 'https://awd-hazel.vercel.app/',
     reportUrl:
       'https://docs.google.com/document/d/1jUAGxDGDjGU8ivIFkfaixPM_h48Wq149OWNNKoqEXYc/edit?tab=t.0',
     shortDescription:
-      'Automated Alternate Wetting and Drying (AWD) paddy irrigation controller conserving water and reducing methane emissions.',
+      'Automated Alternate Wetting and Drying (AWD) water control unit conserving water and optimizing moisture schedules.',
   },
   {
     id: 'rotten-onion',
     name: 'Rotten Onion Monitor',
-    category: 'agri-soil',
-    categoryLabel: 'Agriculture & Soil',
+    category: 'env-soil',
+    categoryLabel: 'Environmental & Soil',
     image: '/devices/site-rotten-onion.png',
     url: 'https://onion-nzwa.vercel.app/',
     reportUrl:
       'https://docs.google.com/document/d/1ACuS9F5ENsFYrIlzFHg0lf-AoKbsZK_IS4a-ktYkTYo/edit?tab=t.0',
     shortDescription:
-      'Smart post-harvest storage VOC gas and microclimate sensor detecting early onion spoilage to curb warehouse losses.',
+      'Smart post-harvest storage VOC gas and microclimate sensor detecting early spoilage to prevent warehouse losses.',
   },
   {
     id: 'air-sense',
     name: 'Air Sense, CO2 & Poultry Health System',
-    category: 'livestock-env',
-    categoryLabel: 'Livestock & Environment',
+    category: 'bio-health',
+    categoryLabel: 'Bio-Sensing & Air',
     image: '/devices/site-air-sense.png',
     url: 'https://airsense-pxs6.vercel.app/',
     reportUrl:
       'https://docs.google.com/document/d/1kF7WtVeRs7cNf7ocShirXrNf0MLB9WdX/edit',
     shortDescription:
-      'NDIR CO₂ and multi-gas environmental monitor safeguarding poultry houses, greenhouses, and indoor air quality.',
+      'NDIR CO₂ and multi-gas environmental monitor safeguarding enclosed enclosures, greenhouses, and indoor air quality.',
   },
   {
     id: 'water-quality',
     name: 'Water Quality Monitoring System (IQUA)',
-    category: 'water-irrigation',
-    categoryLabel: 'Water & Irrigation',
+    category: 'water-fluid',
+    categoryLabel: 'Water & Fluid Systems',
     image: '/devices/site-water-quality.jpg',
     url: 'https://iqua.vercel.app/',
     reportUrl:
@@ -191,8 +191,8 @@ export const TECHNOLOGIES = [
     id: 'asset-tracking',
     name: 'Asset Tracking',
     category: 'tracking-ai',
-    categoryLabel: 'Tracking & AI',
-    image: '/devices/site-asset-tracking.jpg',
+    categoryLabel: 'Tracking & Automation',
+    image: '/devices/site-asset-tracking.png',
     url: 'https://assettracking.vercel.app/',
     reportUrl:
       'https://docs.google.com/document/d/1ObT4f38ooCiUErp-aKWVMW_dQAADtGdvydQPBrxuP5k/edit?tab=t.0',
@@ -202,31 +202,31 @@ export const TECHNOLOGIES = [
   {
     id: 'robokit',
     name: 'BLE Dev Board, Grove Shield & Robokit',
-    category: 'iot-gateways',
+    category: 'iot-industrial',
     categoryLabel: 'IoT, BLE & Industrial',
     image: '/devices/site-robokit.png',
     url: 'https://robotickit.vercel.app/',
     reportUrl:
       'https://docs.google.com/document/d/1nkY-Je_6GfCQibEziEJqUq7SJbYUjAClSyWe0LM_80Y/edit?tab=t.0',
     shortDescription:
-      'Modular CPS Labs hardware kit combining a custom BLE dev board, plug-and-play Grove shield, and robotics chassis.',
+      'Modular embedded hardware kit combining a custom BLE dev board, plug-and-play Grove shield, and robotics chassis.',
   },
   {
     id: 'trolley-weighment',
     name: 'Automatic Trolley Tracking & Weighment System',
     category: 'tracking-ai',
-    categoryLabel: 'Tracking & AI',
+    categoryLabel: 'Tracking & Automation',
     image: '/devices/trolley-weighment.svg',
     url: null,
     reportUrl: null,
     shortDescription:
-      'Automated RFID-enabled load-cell weighment and agricultural trolley tracking platform for transparent mandi & mill operations.',
+      'Automated RFID-enabled load-cell weighment and trolley tracking platform for transparent logistics and mill operations.',
   },
   {
     id: 'liquidation-tracker',
     name: 'Liquidation Tracker',
     category: 'tracking-ai',
-    categoryLabel: 'Tracking & AI',
+    categoryLabel: 'Tracking & Automation',
     image: '/devices/liquidation-tracker.svg',
     url: 'https://chatbot-9wvh.vercel.app/',
     reportUrl:
