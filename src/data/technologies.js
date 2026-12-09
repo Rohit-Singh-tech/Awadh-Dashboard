@@ -1,18 +1,18 @@
 export const TECH_CATEGORIES = [
   { id: 'all', label: 'All Technologies' },
-  { id: 'env-soil', label: 'Environmental & Soil' },
-  { id: 'water-fluid', label: 'Water & Fluid Systems' },
-  { id: 'iot-industrial', label: 'IoT, BLE & Industrial' },
-  { id: 'bio-health', label: 'Bio-Sensing & Air' },
-  { id: 'tracking-ai', label: 'Tracking & Automation' },
+  { id: 'agri-soil', label: 'Agriculture, Soil & Post-Harvest' },
+  { id: 'weather-water', label: 'Weather, Air & Water' },
+  { id: 'livestock-wildlife', label: 'Livestock, Poultry & Wildlife' },
+  { id: 'iot-embedded', label: 'IoT Infrastructure & Embedded' },
+  { id: 'tracking-automation', label: 'Tracking, Cold-Chain & Automation' },
 ];
 
 export const TECHNOLOGIES = [
   {
     id: 'digital-entomology',
     name: 'Digital Entomology',
-    category: 'env-soil',
-    categoryLabel: 'Environmental & Soil',
+    category: 'agri-soil',
+    categoryLabel: 'Agriculture, Soil & Post-Harvest',
     image: '/devices/site-digital-entomology.png',
     url: 'https://staging.d6v0gzjd284f1.amplifyapp.com',
     reportUrl: null,
@@ -22,8 +22,8 @@ export const TECHNOLOGIES = [
   {
     id: 'data-logger',
     name: 'Data Logger',
-    category: 'iot-industrial',
-    categoryLabel: 'IoT, BLE & Industrial',
+    category: 'iot-embedded',
+    categoryLabel: 'IoT Infrastructure & Embedded',
     image: '/devices/site-data-logger.png',
     url: 'https://datalogger-smoky.vercel.app/',
     reportUrl:
@@ -34,8 +34,8 @@ export const TECHNOLOGIES = [
   {
     id: 'rain-gauge',
     name: 'Rain Gauge',
-    category: 'water-fluid',
-    categoryLabel: 'Water & Fluid Systems',
+    category: 'weather-water',
+    categoryLabel: 'Weather, Air & Water',
     image: '/devices/site-rain-gauge.png',
     url: 'https://arg-eosin-gamma.vercel.app/',
     reportUrl:
@@ -46,8 +46,8 @@ export const TECHNOLOGIES = [
   {
     id: 'cow-health',
     name: 'Cow Health Monitoring System',
-    category: 'bio-health',
-    categoryLabel: 'Bio-Sensing & Air',
+    category: 'livestock-wildlife',
+    categoryLabel: 'Livestock, Poultry & Wildlife',
     image: '/devices/site-cow-health.png',
     url: 'https://cowdashboard.vercel.app/',
     reportUrl:
@@ -58,8 +58,8 @@ export const TECHNOLOGIES = [
   {
     id: 'aviear',
     name: 'AviEar',
-    category: 'bio-health',
-    categoryLabel: 'Bio-Sensing & Air',
+    category: 'livestock-wildlife',
+    categoryLabel: 'Livestock, Poultry & Wildlife',
     image: '/devices/site-aviear.png',
     url: 'https://aviear-q9hw.vercel.app/',
     reportUrl:
@@ -70,8 +70,8 @@ export const TECHNOLOGIES = [
   {
     id: 'atrh',
     name: 'ATRH',
-    category: 'bio-health',
-    categoryLabel: 'Bio-Sensing & Air',
+    category: 'weather-water',
+    categoryLabel: 'Weather, Air & Water',
     image: '/devices/site-atrh.png',
     url: 'https://atrh-two-teal.vercel.app/',
     reportUrl:
@@ -82,8 +82,8 @@ export const TECHNOLOGIES = [
   {
     id: 'ble-gateway',
     name: 'BLE Gateway',
-    category: 'iot-industrial',
-    categoryLabel: 'IoT, BLE & Industrial',
+    category: 'iot-embedded',
+    categoryLabel: 'IoT Infrastructure & Embedded',
     image: '/devices/site-ble-gateway.png',
     url: 'https://blegateway.vercel.app/',
     reportUrl:
@@ -94,8 +94,8 @@ export const TECHNOLOGIES = [
   {
     id: 'flow-sensor',
     name: 'Ultrasonic Anemometer',
-    category: 'bio-health',
-    categoryLabel: 'Bio-Sensing & Air',
+    category: 'weather-water',
+    categoryLabel: 'Weather, Air & Water',
     image: '/devices/site-flow-sensor.png',
     url: 'https://ultrasonic-5jhe.vercel.app/',
     reportUrl:
@@ -106,8 +106,8 @@ export const TECHNOLOGIES = [
   {
     id: 'ambitag',
     name: 'Ambitag and AmbiTag Blue',
-    category: 'tracking-ai',
-    categoryLabel: 'Tracking & Automation',
+    category: 'tracking-automation',
+    categoryLabel: 'Tracking, Cold-Chain & Automation',
     image: '/devices/site-ambitag.png',
     url: 'https://ambitag-jb4b.vercel.app/',
     reportUrl:
@@ -118,8 +118,8 @@ export const TECHNOLOGIES = [
   {
     id: 'modview',
     name: 'Modview',
-    category: 'iot-industrial',
-    categoryLabel: 'IoT, BLE & Industrial',
+    category: 'iot-embedded',
+    categoryLabel: 'IoT Infrastructure & Embedded',
     image: '/devices/site-modview.png',
     url: 'https://modview-h812.vercel.app/',
     reportUrl:
@@ -130,8 +130,8 @@ export const TECHNOLOGIES = [
   {
     id: 'soil-spectra',
     name: 'Optical Soil Quality & Soil Spectra',
-    category: 'env-soil',
-    categoryLabel: 'Environmental & Soil',
+    category: 'agri-soil',
+    categoryLabel: 'Agriculture, Soil & Post-Harvest',
     image: '/devices/site-soil-spectra.png',
     url: 'https://soil-utqh.vercel.app/',
     reportUrl:
@@ -142,8 +142,8 @@ export const TECHNOLOGIES = [
   {
     id: 'water-irrigation',
     name: 'Water Irrigation Control System',
-    category: 'water-fluid',
-    categoryLabel: 'Water & Fluid Systems',
+    category: 'agri-soil',
+    categoryLabel: 'Agriculture, Soil & Post-Harvest',
     image: '/devices/site-water-irrigation.png',
     url: 'https://awd-hazel.vercel.app/',
     reportUrl:
@@ -154,8 +154,8 @@ export const TECHNOLOGIES = [
   {
     id: 'rotten-onion',
     name: 'Rotten Onion Monitor',
-    category: 'env-soil',
-    categoryLabel: 'Environmental & Soil',
+    category: 'agri-soil',
+    categoryLabel: 'Agriculture, Soil & Post-Harvest',
     image: '/devices/site-rotten-onion.png',
     url: 'https://onion-nzwa.vercel.app/',
     reportUrl:
@@ -166,8 +166,8 @@ export const TECHNOLOGIES = [
   {
     id: 'air-sense',
     name: 'Air Sense, CO2 & Poultry Health System',
-    category: 'bio-health',
-    categoryLabel: 'Bio-Sensing & Air',
+    category: 'livestock-wildlife',
+    categoryLabel: 'Livestock, Poultry & Wildlife',
     image: '/devices/site-air-sense.png',
     url: 'https://airsense-pxs6.vercel.app/',
     reportUrl:
@@ -178,8 +178,8 @@ export const TECHNOLOGIES = [
   {
     id: 'water-quality',
     name: 'Water Quality Monitoring System (IQUA)',
-    category: 'water-fluid',
-    categoryLabel: 'Water & Fluid Systems',
+    category: 'weather-water',
+    categoryLabel: 'Weather, Air & Water',
     image: '/devices/site-water-quality.jpg',
     url: 'https://iqua.vercel.app/',
     reportUrl:
@@ -190,8 +190,8 @@ export const TECHNOLOGIES = [
   {
     id: 'asset-tracking',
     name: 'Asset Tracking',
-    category: 'tracking-ai',
-    categoryLabel: 'Tracking & Automation',
+    category: 'tracking-automation',
+    categoryLabel: 'Tracking, Cold-Chain & Automation',
     image: '/devices/site-asset-tracking.png',
     url: 'https://assettracking.vercel.app/',
     reportUrl:
@@ -202,8 +202,8 @@ export const TECHNOLOGIES = [
   {
     id: 'robokit',
     name: 'BLE Dev Board, Grove Shield & Robokit',
-    category: 'iot-industrial',
-    categoryLabel: 'IoT, BLE & Industrial',
+    category: 'iot-embedded',
+    categoryLabel: 'IoT Infrastructure & Embedded',
     image: '/devices/site-robokit.png',
     url: 'https://robotickit.vercel.app/',
     reportUrl:
@@ -214,8 +214,8 @@ export const TECHNOLOGIES = [
   {
     id: 'trolley-weighment',
     name: 'Automatic Trolley Tracking & Weighment System',
-    category: 'tracking-ai',
-    categoryLabel: 'Tracking & Automation',
+    category: 'tracking-automation',
+    categoryLabel: 'Tracking, Cold-Chain & Automation',
     image: '/devices/trolley-weighment.svg',
     url: null,
     reportUrl: null,
@@ -225,8 +225,8 @@ export const TECHNOLOGIES = [
   {
     id: 'liquidation-tracker',
     name: 'Liquidation Tracker',
-    category: 'tracking-ai',
-    categoryLabel: 'Tracking & Automation',
+    category: 'tracking-automation',
+    categoryLabel: 'Tracking, Cold-Chain & Automation',
     image: '/devices/site-liquidation-tracker.png',
     url: 'https://chatbot-9wvh.vercel.app/',
     reportUrl:

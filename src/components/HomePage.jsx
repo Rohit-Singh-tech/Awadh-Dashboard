@@ -17,11 +17,11 @@ import { TECHNOLOGIES, TECH_CATEGORIES } from '../data/technologies';
 const HERO_DEVICES = TECHNOLOGIES.filter((t) => t.url && t.image.endsWith('.png'));
 
 const DOMAIN_ICONS = {
-  'env-soil': Leaf,
-  'water-fluid': Droplets,
-  'iot-industrial': Cpu,
-  'bio-health': Activity,
-  'tracking-ai': MapPin,
+  'agri-soil': Leaf,
+  'weather-water': Droplets,
+  'livestock-wildlife': Activity,
+  'iot-embedded': Cpu,
+  'tracking-automation': MapPin,
 };
 
 export default function HomePage({ onNavigate }) {

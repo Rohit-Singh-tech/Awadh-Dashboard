@@ -74,7 +74,7 @@ export default function TechnologiesPage({ initialCategory = 'all' }) {
         </div>
 
         {/* Category Filter Tabs */}
-        <div className="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto pb-3 mb-8">
+        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 max-w-5xl mx-auto mb-8">
           {TECH_CATEGORIES.map((cat) => {
             const count =
               cat.id === 'all'
@@ -87,7 +87,7 @@ export default function TechnologiesPage({ initialCategory = 'all' }) {
                 key={cat.id}
                 type="button"
                 onClick={() => setActiveCategory(cat.id)}
-                className={`shrink-0 px-3.5 py-2 rounded-md text-xs sm:text-sm font-semibold border transition-all inline-flex items-center gap-1.5 cursor-pointer ${
+                className={`px-3.5 py-2 rounded-md text-xs sm:text-sm font-semibold border transition-all inline-flex items-center gap-1.5 cursor-pointer ${
                   isActive
                     ? 'bg-[#003388] text-white border-[#003388] shadow-sm'
                     : 'bg-white text-slate-700 border-slate-200 hover:border-[#ff9f10] hover:text-[#003388]'
